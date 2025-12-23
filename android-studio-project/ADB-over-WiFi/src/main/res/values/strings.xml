@@ -10,4 +10,5 @@
     <string name="message_not_connected">Not connected to WiFi network.</string>
     <string name="message_connected">Connect remotely:</string>
     <string translatable="false" name="message_connection_url">adb connect %1$s:%2$d</string>
+    <string name="message_error_toggle">Failed to toggle ADB mode. Please check that the device is rooted.</string>
 </resources>

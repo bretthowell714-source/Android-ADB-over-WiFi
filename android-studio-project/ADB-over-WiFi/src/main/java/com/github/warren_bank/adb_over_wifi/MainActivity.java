@@ -4,11 +4,14 @@ import com.github.warren_bank.adb_over_wifi.helpers.Shell;
 
 import android.app.Activity;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
+import android.widget.Toast;
 
 public class MainActivity extends Activity {
+    private static final String TAG = "MainActivity";
     private static int default_adbd_port = 5555;
 
     private TextView message;
@@ -75,6 +78,8 @@ public class MainActivity extends Activity {
             reset();
         }
         catch(Exception e) {
+            Log.e(TAG, "Failed to toggle ADB mode", e);
+            Toast.makeText(this, getString(R.string.message_error_toggle), Toast.LENGTH_LONG).show();
         }
         is_busy = false;
     }
